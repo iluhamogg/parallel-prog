@@ -1,0 +1,7 @@
+A.txt
+B.txt
+result.txt
+*.exe
+*.obj
+/matrix_cuda
+__pycache__/
