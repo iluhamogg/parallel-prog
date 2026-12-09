@@ -1,0 +1,188 @@
+Generated 200x200 matrices
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=1 time_sec=0.022504091 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=1 time_sec=0.022824049 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=1 time_sec=0.022524118 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=2 time_sec=0.011768103 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=2 time_sec=0.012109041 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=2 time_sec=0.011954069 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=4 time_sec=0.006528854 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=4 time_sec=0.006472826 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=4 time_sec=0.006236792 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=8 time_sec=0.004595041 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=8 time_sec=0.004397869 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=8 time_sec=0.004333973 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=16 time_sec=0.003610134 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=16 time_sec=0.003641844 operations=16000000 matrix_bytes=960000
+srun: cluster configuration lacks support for cpu binding
+N=200 processes=16 time_sec=0.003659964 operations=16000000 matrix_bytes=960000
+Generated 400x400 matrices
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=1 time_sec=0.141619921 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=1 time_sec=0.140992165 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=1 time_sec=0.140846968 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=2 time_sec=0.072838068 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=2 time_sec=0.072814941 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=2 time_sec=0.072742939 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=4 time_sec=0.038707972 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=4 time_sec=0.038770914 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=4 time_sec=0.038228035 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=8 time_sec=0.022708893 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=8 time_sec=0.022168875 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=8 time_sec=0.022706032 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=16 time_sec=0.014619112 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=16 time_sec=0.014457941 operations=128000000 matrix_bytes=3840000
+srun: cluster configuration lacks support for cpu binding
+N=400 processes=16 time_sec=0.013865948 operations=128000000 matrix_bytes=3840000
+Generated 800x800 matrices
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=1 time_sec=0.880189180 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=1 time_sec=1.144450903 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=1 time_sec=0.881027222 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=2 time_sec=0.637411118 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=2 time_sec=0.630386114 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=2 time_sec=0.626018047 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=4 time_sec=0.373378992 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=4 time_sec=0.383831978 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=4 time_sec=0.371860027 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=8 time_sec=0.253295898 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=8 time_sec=0.256472111 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=8 time_sec=0.257980824 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=16 time_sec=0.141548872 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=16 time_sec=0.139734983 operations=1024000000 matrix_bytes=15360000
+srun: cluster configuration lacks support for cpu binding
+N=800 processes=16 time_sec=0.139734030 operations=1024000000 matrix_bytes=15360000
+Generated 1200x1200 matrices
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=1 time_sec=2.697014093 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=1 time_sec=2.696254969 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=1 time_sec=2.642055988 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=2 time_sec=1.926979065 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=2 time_sec=1.952661991 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=2 time_sec=1.951643944 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=4 time_sec=1.222923040 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=4 time_sec=1.228007078 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=4 time_sec=1.210737944 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=8 time_sec=0.719980955 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=8 time_sec=0.713428974 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=8 time_sec=0.713682890 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=16 time_sec=0.368940115 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=16 time_sec=0.376806021 operations=3456000000 matrix_bytes=34560000
+srun: cluster configuration lacks support for cpu binding
+N=1200 processes=16 time_sec=0.372242212 operations=3456000000 matrix_bytes=34560000
+Generated 1600x1600 matrices
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=1 time_sec=10.131581068 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=1 time_sec=9.893699884 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=1 time_sec=10.134498119 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=2 time_sec=6.493783951 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=2 time_sec=6.513023138 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=2 time_sec=6.466578960 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=4 time_sec=3.557587862 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=4 time_sec=3.518774033 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=4 time_sec=3.595953941 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=8 time_sec=2.045955896 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=8 time_sec=2.071294069 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=8 time_sec=2.078503847 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=16 time_sec=1.056694984 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=16 time_sec=1.045566797 operations=8192000000 matrix_bytes=61440000
+srun: cluster configuration lacks support for cpu binding
+N=1600 processes=16 time_sec=1.081156969 operations=8192000000 matrix_bytes=61440000
+Generated 2000x2000 matrices
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=1 time_sec=23.117304802 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=1 time_sec=23.082973003 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=1 time_sec=23.010323048 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=2 time_sec=12.129183054 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=2 time_sec=12.148772955 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=2 time_sec=12.266422033 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=4 time_sec=6.512911081 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=4 time_sec=6.503595114 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=4 time_sec=6.617187023 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=8 time_sec=4.177294016 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=8 time_sec=4.319627047 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=8 time_sec=4.202373028 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=16 time_sec=2.036728144 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=16 time_sec=2.122637987 operations=16000000000 matrix_bytes=96000000
+srun: cluster configuration lacks support for cpu binding
+N=2000 processes=16 time_sec=2.128057957 operations=16000000000 matrix_bytes=96000000
+Completed: 90 measurements
+Completed. Download cluster_results.tar.gz
