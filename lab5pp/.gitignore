@@ -1,0 +1,13 @@
+/matrix_mpi
+/A.txt
+/B.txt
+/result.txt
+__pycache__/
+.venv/
+*.o
+
+/results/[0-9]*/
+/cluster_results.tar.gz
+/slurm-*.out
+!/slurm-364606.out
+/job.sh.bak
